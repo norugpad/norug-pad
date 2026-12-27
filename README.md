@@ -5,8 +5,6 @@ Anti-rug launchpad concept for Solana.
 ## Status
 - Free paper-trading prototype live: https://muse.ai/s/launchpad-xdxj72xg1xeuxufxx/P8MWebH77wP5qzKWAyYaLCZy3HmxZNPP2PBPGkXy2AA
 - Prototype is paper-only. Real on-chain contracts do not exist yet.
-- Official project coin on Pump.fun: $PAD `5uAnyh72PVo5EJPjNArvrLrArNhwYCKKvK3QqbT9pump`
-  - The coin does not enforce launchpad protections. High risk. DYOR. No returns guaranteed.
 
 ## Problem
 Memecoin launches onboard many new Solana users, but classic rug moves burn traders and honest creators: liquidity pulled, mint/freeze abuse, hidden dev allocation, whale concentration.
